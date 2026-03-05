@@ -1,0 +1,21 @@
+* {
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
+}
+section {
+  min-height: 100vh;
+  background-image: linear-gradient(to right, #000, #cec8c8);
+}
+
+.content {
+  background-image: linear-gradient(#17473b, #3da195);
+}
+img {
+  width: 32px;
+  height: 24px;
+  position: absolute;
+  left: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+}

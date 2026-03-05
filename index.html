@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rate Exchange</title>
+    <link rel="stylesheet" href="style/bootstrap.min.css" />
+    <link rel="stylesheet" href="style/all.min.css" />
+    <link rel="stylesheet" href="style/style.css" />
+  </head>
+  <body>
+    
+    <section>
+      <nav class="bg-black">
+        <h2 class="text-warning py-3 ps-5">Currency-Converter</h2>
+      </nav>
+      <container class="row align-items-center">
+        <div class="col-md-6 col-sm-10 content w-75 mx-auto my-5">
+          <p class="fs-4 fw-bold text-secondary mb-1">Amount</p>
+          <div class="mb-5 position-relative">
+            <input type="number" value="1" class="form-control bg-transparent border-0 text-light" id="amount">
+            <hr class="border-primary border-4 mt-0">
+            <i class="fa-solid fa-arrow-right-arrow-left text-primary fs-3 position-absolute end-0 top-50 translate-middle-y me-3" style="cursor: pointer;"></i>
+          </div>
+          <div class="d-flex flex-column mx-auto w-75 mb-4">
+            <div class="mb-3 position-relative">
+              <select id="fromCountry" name="fromCurrency" class="form-select ps-5">
+                <option value="AED">United Arab Emirates Dirham</option>
+              </select>
+              <img id="fromImg" src="https://flagsapi.com/AE/shiny/32.png" alt="From Flag">
+            </div>
+            <div class="mb-3 position-relative">
+              <select id="toCountry" name="toCurrency" class="form-select ps-5">
+                <option value="AED">United Arab Emirates Dirham</option>
+              </select>
+              <img id="toImg" src="https://flagsapi.com/AE/shiny/32.png" alt="To Flag">
+            </div>
+            <button class="btn btn-secondary fs-5 fw-bold">Convert</button>
+          </div>
+          <div class="text-center mb-5">
+            <h1 class="result text-light">1 AED = 1 AED</h1>
+          </div>
+        </div>
+      </container>
+    </section>
+    
+    <!-- <img src="https://flagsapi.com/AF/shiny/64.png" /> -->
+
+    <script src="JS/bootstrap.bundle.js"></script>
+    <script src="JS/countries.js"></script>
+    <script src="JS/index.js"></script>
+  </body>
+</html>
